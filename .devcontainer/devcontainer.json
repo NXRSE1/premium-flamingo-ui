@@ -1,0 +1,12 @@
+{
+  "name": "Flamingo Estate UI",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Next.js Dev Server",
+      "onAutoForward": "openPreview",
+      "visibility": "public"
+    }
+  },
+  "postStartCommand": "cd /workspaces/premium-flamingo-ui && npm install"
+}
